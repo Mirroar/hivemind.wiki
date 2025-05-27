@@ -4,5 +4,5 @@ Welcome to the Hivemind Wiki! This space is dedicated to helping users and contr
 
 While the [README](https://github.com/Mirroar/hivemind/blob/master/README.md) provides a comprehensive overview and setup instructions, this wiki focuses on:
 
-- **[Modifying and extending the bot](Modifying and Extending)**: Learn how to adjust settings, use callbacks, and leverage the dependency injection (DI) container to add or change functionality.
-- **[Understanding core functionality](Understanding Core Functionality)**: Explore how processes, creep roles, throttling, traffic management, and multi-room navigation work within Hivemind.
+- **[Modifying and extending the bot](Modifying-and-Extending)**: Learn how to adjust settings, use callbacks, and leverage the dependency injection (DI) container to add or change functionality.
+- **[Understanding core functionality](Understanding-Core-Functionality)**: Explore how processes, creep roles, throttling, traffic management, and multi-room navigation work within Hivemind.
