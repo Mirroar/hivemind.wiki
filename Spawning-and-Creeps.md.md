@@ -63,9 +63,9 @@ spawnManager.registerSpawnRole('myCustomRole', new MySpawnRole());
 
 ## Example: Real-World Spawn Role Implementation
 
-For a more in-depth example, see the existing `HelperSpawnRole` in [`src/spawn-role/helper.ts`](../src/spawn-role/helper.ts). This class demonstrates how to:
+For a more in-depth example, see the existing `HelperSpawnRole` in [`src/spawn-role/helper.ts`](https://github.com/Mirroar/hivemind/blob/master/src/spawn-role/helper.ts). This class demonstrates how to:
 - Limit the number of helpers spawned based on room conditions
 - Use the `BodyBuilder` class to dynamically generate an optimal creep body based on available energy and desired part ratios
 - Set up initial creep memory for the spawned helper
 
-The `BodyBuilder` utility (see [`src/creep/body-builder.ts`](../src/creep/body-builder.ts)) is especially useful for creating flexible and efficient creep bodies. It allows you to specify part weights, movement modes, energy limits, and more, so your creeps are well-suited to their tasks and your current economy.
+The `BodyBuilder` utility (see [`src/creep/body-builder.ts`](https://github.com/Mirroar/hivemind/blob/master/src/creep/body-builder.ts)) is especially useful for creating flexible and efficient creep bodies. It allows you to specify part weights, movement modes, energy limits, and more, so your creeps are well-suited to their tasks and your current economy.
