@@ -69,7 +69,3 @@ For a more in-depth example, see the existing `HelperSpawnRole` in [`src/spawn-r
 - Set up initial creep memory for the spawned helper
 
 The `BodyBuilder` utility (see [`src/creep/body-builder.ts`](../src/creep/body-builder.ts)) is especially useful for creating flexible and efficient creep bodies. It allows you to specify part weights, movement modes, energy limits, and more, so your creeps are well-suited to their tasks and your current economy.
-
----
-
-Next: [Throttling](Throttling.md)
